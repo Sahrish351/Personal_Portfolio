@@ -1178,6 +1178,11 @@ body {
   transform: translateY(-3px);
 }
 
+.about .content-wrapper {
+  width: 100%;
+  margin: 0 auto;
+}
+
 .about .content-wrapper .bio-section { margin-bottom: 50px; }
 
 .about .content-wrapper .bio-section .section-tag {
@@ -1276,6 +1281,30 @@ body {
   margin-bottom: 32px;
 }
 
+.about .content-wrapper .skills-showcase {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about .content-wrapper .skills-showcase .skills-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.about .content-wrapper .skills-showcase .skills-list .skill-item {
+  text-align: left;
+  width: 100%;
+}
+
 .about .content-wrapper .skills-showcase .skills-list .skill-item { margin-bottom: 28px; }
 
 .about .content-wrapper .skills-showcase .skills-list .skill-item .skill-info {
@@ -1358,6 +1387,12 @@ body {
   .about .content-wrapper .bio-section h2 { font-size: 26px; }
   .about .content-wrapper .details-grid .detail-item { padding: 18px; }
   .about .content-wrapper .details-grid .detail-item i { font-size: 24px; }
+}
+
+@media (max-width: 768px) {
+  .about .content-wrapper .skills-showcase .skills-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ========== RESUME ========== */
@@ -2797,3 +2832,61 @@ body {
     justify-content: center !important;
   }
 }
+
+.skills-showcase .skill-item {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.skills-showcase .skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.skills-showcase .progress {
+  width: 100%;
+  height: 12px;
+  background: #2a2a2a;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.skills-showcase .progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ff4d4f, #ff4d4f);
+  border-radius: 50px;
+  transition: width 1s ease;
+}
+
+.skills-showcase .skills-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skills-showcase h3,
+.skills-showcase .section-tag {
+  text-align: center;
+  display: block;
+  width: 100%;
+  margin-bottom: 40px;
+  color: #ff4d4f;
+}
+
+.skills-showcase h2 {
+  text-align: center;
+  display: block;
+  width: 100%;
+  margin-bottom: 40px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.skills-showcase {
+  width: 100%;
+  padding: 0 120px;   /* left + right space */
+  box-sizing: border-box;
+}
+
