@@ -1,5 +1,5 @@
 (function () {
-  emailjs.init("9A9kYs-7-__Y3yT6X"); 
+  emailjs.init("9A9kYs-7-__Y3yT6X");
 })();
 
 document.getElementById("contact-form").addEventListener("submit", function (e) {
