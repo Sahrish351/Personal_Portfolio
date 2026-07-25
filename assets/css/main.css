@@ -574,16 +574,36 @@ textarea:focus-visible,
 }
  
 @media (max-width: 767px) {
+  /* Stack every footer column full-width, left-aligned - premium single-column mobile pattern */
+  .footer .footer-top .row > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .footer .footer-top .row {
+    row-gap: 38px;
+  }
   .footer .footer-about,
-  .footer .footer-contact { text-align: center; }
-  .footer .footer-about .logo { justify-content: center; }
-  .footer .social-links { justify-content: center; }
-  .footer .footer-about p { margin-left: auto; margin-right: auto; max-width: 420px; }
-  .footer h4::after { left: 50%; transform: translateX(-50%); }
-}
- 
-@media (max-width: 767px) {
-  .footer .footer-links { text-align: left; }
+  .footer .footer-links,
+  .footer .footer-contact {
+    text-align: left;
+  }
+  .footer .footer-contact {
+    text-align: left !important;
+  }
+  .footer .footer-about .logo,
+  .footer .social-links {
+    justify-content: flex-start;
+  }
+  .footer .footer-about p {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 100%;
+  }
+  .footer h4::after {
+    left: 0;
+    transform: none;
+  }
+  .footer .footer-links { margin-bottom: 0; }
 }
  
 /* ========== PRELOADER ========== */
@@ -734,6 +754,11 @@ section,
 @media (max-width: 1199px) {
   section,
   .section { scroll-margin-top: 66px; }
+}
+
+@media (max-width: 768px) {
+  section,
+  .section { padding: 56px 0; }
 }
  
 .section-title {
@@ -2131,6 +2156,18 @@ body {
   .section-title h2 {
     font-size: 2rem;
   }
+  .section-title {
+    padding-bottom: 58px;
+  }
+  .resume .section-header {
+    margin-top: 8px;
+  }
+  .portfolio .portfolio-filters {
+    margin-top: 8px;
+  }
+  .contact .row.gy-4 {
+    margin-top: 4px;
+  }
 }
  
 /* ========== PAGE TITLE (service-details) ========== */
@@ -2902,4 +2939,3 @@ body {
     scroll-behavior: auto !important;
   }
 }
- 
